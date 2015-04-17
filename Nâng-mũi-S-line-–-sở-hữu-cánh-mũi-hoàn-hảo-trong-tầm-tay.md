@@ -3,12 +3,14 @@
 Vậy nâng sửa mũi S line là gì và vì sao loại hình thẩm mỹ chuyên sâu này lại đặc biệt được yêu thích và nó có tác hại hay không?
 
 ![Nâng mũi S line cho bạn đẹp hơn](http://i358.photobucket.com/albums/oo25/kenlee_7656/nang-mui-S-line_zpse489adf4.jpg)
+_Nâng mũi S line cho bạn đẹp hơn_
 
 Theo các chuyên gia thẩm mỹ tại các trung tâm đầu ngành hiện nay, mũi S line hiện đang là tiêu chí chuẩn nhất của một cánh mũi cao, thon gọn đẹp hoàn hảo. Xét về mặt cấu trúc thì mũi S line là chiếc mũi có hình dáng thanh tú, sống mũi cao, có độ võng chuẩn, mềm mại, có chóp và hai cánh mũi thon gọn không quá to, lỗ nhỏ, khoảng cách hai cánh mũi đến trụ mũi phải cân đối. Dáng mũi S line sẽ tạo một nét cong mềm mại từ giữa hai hài hoà và góp phần tôn lên các đường nét trên khuôn mặt.
 
 Không dừng lại ở đó, với việc sử dụng sụn (sụn vành tai)  đặt vào mũi từ đó  tạo hình dáng như ý, an toàn và không gây phản ứng phụ. Ngoài ra, việc sử dụng sụn tự thân còn khắc phục được các nhược điểm thường gặp trong nâng mũi như lộ sống mũi, đầu mũi lệch méo hoặc bị bóng đỏ … hay biến chứng lộ chất liệu độn dưới da đầu mũi.
 
 ![Thẩm mỹ đúng cách cho bạn tự tin hơn trong cuộc sống](http://i358.photobucket.com/albums/oo25/kenlee_7656/da-mat-sang-min_zps2ff443fe.jpg)
+_Thẩm mỹ đúng cách cho bạn tự tin hơn trong cuộc sống_
 
 Mặt khác, trong quá trình nâng mũi S line khách hàng sẽ được các chuyên gia **[thẩm mỹ Hàn Quốc](https://www.youtube.com/watch?v=X8Mg4w09rpI)** hành đầu thực hiện điều chỉnh cánh mũi sao cho cân đối, hài hòa nhất với từng đặc thù riêng biệt khác nhau của từng gương mặt.
 

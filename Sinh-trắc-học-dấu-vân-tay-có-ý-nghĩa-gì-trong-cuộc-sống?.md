@@ -1,11 +1,11 @@
-Elite Symbol là một công ty **[Sinh trắc vân tay ở HCM ](http://elite-symbol.com/sinh-trac-hoc-dau-van-tay/)** và Hà Nội được đông đảokhách hàng lựa chọn và tin tưởng sử dụng dịch vụ. Trong nội dung bài viết hôm nay, Elite Symbol xin phép được chia sẻ với các bạn về ý nghĩa của sinh trắc vân tay.
+Elite Symbol là một công ty **[Sinh trắc vân tay ở HCM](http://elite-symbol.com/sinh-trac-hoc-dau-van-tay/)** và Hà Nội được đông đảokhách hàng lựa chọn và tin tưởng sử dụng dịch vụ. Trong nội dung bài viết hôm nay, Elite Symbol xin phép được chia sẻ với các bạn về ý nghĩa của sinh trắc vân tay.
 
 Sinh trắc vân tay tìm kiếm tiềm năng của não bộ, những khả năng bẩm sinh, điểm mạnh, điểm yếu và các chỉ số thông minh để có thể định hướng tốt nhất cho tương lai sau này.
 
 ![Hãy định hướng tương lai cho trẻ ngay từ bây giờ](https://i.imgur.com/XzHXvBB.jpg)    
 Hãy định hướng tương lai cho trẻ ngay từ bây giờ
 
-Dịch vụ **[sinh trắc vân tay cho bé ở HCM ](https://www.youtube.com/playlist?list=PLG8UEZ09DkBwmDPVUHuzmRZ_sErA_T7zc)** giúp cho các bậc cha mẹ thấu hiểu con cái mình một cách chính xác, sâu sắc từ tính cách, tiềm năng não bộ, những khả năng vượt trội và định hướng nghề nghiệp phù hợp với thiên hướng bẩm sinh và tính cách của trẻ.
+Dịch vụ **[sinh trắc vân tay cho bé ở HCM](https://www.youtube.com/playlist?list=PLG8UEZ09DkBwmDPVUHuzmRZ_sErA_T7zc)** giúp cho các bậc cha mẹ thấu hiểu con cái mình một cách chính xác, sâu sắc từ tính cách, tiềm năng não bộ, những khả năng vượt trội và định hướng nghề nghiệp phù hợp với thiên hướng bẩm sinh và tính cách của trẻ.
 
 Để thực hiện sinh trắc dấu vân tay, các bậc phụ huynh sẽ trực tiếp đưa con đến trung tâm này để quét 10 dấu vân tay bằng một phần mềm chuyên dụng, sau đó gửi dấu vân tay cho các chuyên gia tiến hành phân tích, nghiên cứu và khoảng hơn 10 ngày sau sẽ có kết quả. 
 
@@ -26,4 +26,4 @@ Não bộ của con người hoạt động theo quy luật là giảm dần, th
 
 Tuy nhiên, các bậc cha mẹ không cần vội vàng cho con đi xem sinh trắc vân tay quá sớm mà nên đợi ít nhất khi trẻ đã được khoảng 1 tuổi trở lên vì da tay trẻ cần đủ độ dày tương đối mới có thể đảm bảo máy scan lấy được vân tay chính xác và rõ nét nhất.
 
-Hãy tìm hiểu thêm thông tin về **[cách xem sinh trắc vân tay ](https://www.facebook.com/sinhtracvantayelitesymbol/)** và được tư vấn cụ thể, chi tiết hơn bởi chuyên gia của Elite Symbol.
+Hãy tìm hiểu thêm thông tin về **[cách xem sinh trắc vân tay](https://www.facebook.com/sinhtracvantayelitesymbol/)** và được tư vấn cụ thể, chi tiết hơn bởi chuyên gia của Elite Symbol.

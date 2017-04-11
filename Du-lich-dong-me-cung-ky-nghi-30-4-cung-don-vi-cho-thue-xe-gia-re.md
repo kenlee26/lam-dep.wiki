@@ -16,6 +16,7 @@ Liên hệ với chúng tôi qua 04.3993.65.65 - 0969.183.183 -0903.441.336 ho�
 Ngay phía dưới chân, du khách sẽ cảm nhận được dòng nước trong xanh của hồ Mê Cung. Tất cả như tạo nên một bức tranh tuyệt đẹp vừa có đá, có sắc, có hương, mở ra cả một không gian hiền hòa, nhưng vẫn đầy nét nên thơ, trữ tình.
 
 ![Động Mê Cung vịnh Hạ Long](http://i.imgur.com/wy7gUG5.jpg)
+
 Động Mê Cung vịnh Hạ Long
 
 Ra khỏi cửa động, leo tiếp thêm một vài bậc đá nữa, nhìn xuống dưới một hồ nước hiện lên độc đáo hi bị núi vây kín, bốn mùa nước xanh biếc, trong veo, phẳng lặng, trong đó là thế giới đa dạng của các loài sinh vật. 

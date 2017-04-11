@@ -7,7 +7,7 @@ Nói qua về Vân Hải, chúng tôi là công ty chuyên cung cấp dịch v�
 
 Bảng giá cho thuê xe đi du lịch tại Vân Hải
 
-Bảng giá cho thuê xe 4 chỗ, xe 7 chỗ, [Thue xe 45 cho gia re nhat tai Ha Noi ](https://www.youtube.com/watch?v=zwr5ECZkAjg) bên trên có thể thay đổi theo thời điểm, tuỳ vào giá xăng dầu hoặc cầu đường và tuỳ thuộc vào hành trình của quý khách.
+Bảng giá cho thuê xe 4 chỗ, xe 7 chỗ, [Thue xe 45 cho gia re nhat tai Ha Noi](https://www.youtube.com/watch?v=zwr5ECZkAjg) bên trên có thể thay đổi theo thời điểm, tuỳ vào giá xăng dầu hoặc cầu đường và tuỳ thuộc vào hành trình của quý khách.
 
 Liên hệ với chúng tôi qua 04.3993.65.65 - 0969.183.183 -0903.441.336 hoặc đến trực tiếp địa chỉ: Tầng 5 - tòa nhà 129 Phan Văn Trường - Cầu Giấy - Hà Nội để nhận báo giá tốt nhất nhé. 
 

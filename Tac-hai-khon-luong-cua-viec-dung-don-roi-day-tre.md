@@ -40,4 +40,4 @@ Với những trẻ từ 1 đến 3 tuổi, việc ba mẹ tạm thời phớt l
 
 Sinh trắc học dấu vân tay là một trong những phương pháp khoa học, phân tích sự liên quan giữa não bộ và các dấu vân tay, từ đó cho bố mẹ những thông tin về tính cách cũng như suy nghĩ của trẻ.
 
-Để tìm hiểu thêm về phương pháp sinh trắc học dấu vân tay cũng như để biết [Sinh trac van tay co chinh xac khong ](https://ok.ru/sinhtracvantaycochinhxackhong), hãy liên hệ với Elite Symbol để nhận được sự tư vấn miễn phí ngay hôm nay nhé.
+Để tìm hiểu thêm về phương pháp sinh trắc học dấu vân tay cũng như để biết [Sinh trac van tay co chinh xac khong](https://ok.ru/sinhtracvantaycochinhxackhong), hãy liên hệ với Elite Symbol để nhận được sự tư vấn miễn phí ngay hôm nay nhé.

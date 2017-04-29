@@ -53,7 +53,7 @@ Sinh trắc vân tay giúp:
 
 -Xây dựng những đội nhóm hiệu quả.
 
-Với những lợi ích về sinh trắc vân tay mà Elite Symbol chia sẻ chắc hẳn bạn đã có câu trả lời cho câu hỏi “[sinh trac van tay cho be o HCM ](http://bit.ly/2mGEtvq)?”
+Với những lợi ích về sinh trắc vân tay mà Elite Symbol chia sẻ chắc hẳn bạn đã có câu trả lời cho câu hỏi “[sinh trac van tay cho be o HCM](http://bit.ly/2mGEtvq)?”
 
 Chúc bạn và gia đình luôn thành công!
 

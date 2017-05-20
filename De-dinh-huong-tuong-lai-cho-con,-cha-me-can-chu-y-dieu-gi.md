@@ -26,6 +26,7 @@ Mỗi một đứa trẻ đều có thể nổi trội ở một hoặc vài kh�
 [Sinh trac van tay cho be o HCM](https://www.youtube.com/playlist?list=PLG8UEZ09DkBwmDPVUHuzmRZ_sErA_T7zc) là phương pháp khoa học, nghiên cứu sự dựa trên mối liên quan giữa não bộ và các dấu vân tay trên đầu ngón tay mỗi người.
 
 ![](http://i.imgur.com/Eif54El.jpg)
+
 Dính vững chắc để con học tập
 
 Dựa trên các chủng vân tay thấy được trên đầu ngón tay, người ta có thể khám phá ra

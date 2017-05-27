@@ -4,7 +4,8 @@ Giới thiệu về Elite Symbol, dịch vụ [Sinh trắc vân tay](http://elit
 
 Đặc biệt, sinh trắc vân tay còn giúp cha mẹ định hướng được nghề nghiệp cho con cái phù hợp với tiềm năng vốn có, giúp tránh lãng phí tiền bạc và thời gian quý báu cho gia đình bạn.
 
-http://i.imgur.com/quNv8Tl.jpg
+![](http://i.imgur.com/quNv8Tl.jpg)
+
 Hãy điều chỉnh cảm xúc để bản thân luôn vui vẻ
 
 Elite Symbol tự tin rằng sẽ đem đến cho bạn những dịch vụ [sinh trắc vân tay cho bé](https://www.youtube.com/playlist?list=PLG8UEZ09DkBwmDPVUHuzmRZ_sErA_T7zc) khoa học và hiệu quả. Dưới đây cùng chúng tôi tìm hiểu một số cách giúp bạn quản lý cảm xúc của mình nhé.

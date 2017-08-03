@@ -11,6 +11,7 @@ Trên thị trường hiện có 3 loại máy lọc không khí gia đình vớ
 Các phòng có diện tích lớn hơn như phòng ăn thông với phòng bếp hoặc phòng bếp thông với phòng khách thì tốt hơn là nên chọn các máy loại có diện tích sử dụng 40-45m2, có chức năng hút mùi, các máy này có thiết kế cánh quạt gió lớn hơn, các màng lọc lớn hơn tỉ lệ thuận với kích cỡ của máy lọc để có thể hút lọc không khí hiệu quả ở không gian lớn.
 
 ![](http://i.imgur.com/cyUV8xh.gif)
+
 Phòng khách thường khá rộng rãi thích hợp với máy lọc diện tích 45m2
 
 Không gian sử dụng máy
@@ -22,6 +23,7 @@ Việc lựa chọn [Máy lọc không khí gia đình giá rẻ](https://ok.ru/
 Đặc điểm không khí của khu vực dùng máy lọc như phòng bật điều hòa, phòng có nắng chiếu… thường không khi sẽ bị khô, đặc biệt là vào mùa đông, không khí khô hanh sẽ gây khó khăn trong hô hấp và làm cho làn da dễ mất nước, khô nứt nẻ, lúc này một chiếc máy lọc không khí có trang bị chức năng tạo ẩm sẽ rất hữu ích đối với sức khỏe và việc chăm sóc làn da. 
 
 ![](http://i.imgur.com/7HJeunb.jpg)
+
 Các máy lọc cao cấp có chế độ tiết kiệm được đánh giá cao
 
 Khả năng tiết kiệm điện

@@ -7,6 +7,7 @@ Cơ sở khoa học cuả sinh trắc vân tay
 Thưa các bậc phụ huynh, ngành sinh trắc vân tay này đã được khoa học nghiên cứu từ thế kỉ 19, các nước phát triển họ đã áp dụng vào nhiều lĩnh vực từ lâu rồi, mà sinh trắc vân tay mới vào Việt Nam được khoảng 5 đến 6 năm. Về công nghệ, mỗi đơn vị họ lại có công nghệ phân tích từ các nguồn khác nhau, có của Mỹ, Maylasia, Sigapore...
 
 ![](http://i.imgur.com/aNkcHVh.jpg)
+
 Thực hiện sinh trắc vân tay cho bé
 
 Sinh trắc vân tay có đúng không? 

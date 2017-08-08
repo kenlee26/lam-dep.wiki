@@ -4,7 +4,7 @@ Chế độ Tự động làm sạch cũng là một ưu điểm lớn, đặc t
 
 Một trong những yêu cầu của người sử dụng khi chọn mua bất kỳ một sản phẩm hàng hóa nói chung, cũng như máy lạnh nói riêng đó chính là tính tiện ích, tiện dụng của sản phẩm. Đặc biệt trong thời điểm hiện nay, khi khoảng thời gian rảnh rỗi của con người ngày càng bị thu hẹp lại thì những chiếc máy lạnh được trang bị các tính năng tự động, đề cao tính tiện nghi trong sử dụng sẽ luôn nhận được sự ưu ái, ưa chuộng hơn.
 
-http://i.imgur.com/UzzyGWY.jpg
+![](http://i.imgur.com/UzzyGWY.jpg)
 Máy lạnh Samsung được trang bị nhiều chế độ hiện đại
 
 Nếu như những chiếc máy lạnh Inverter giá rẻ nhất mang đến cho người dùng tính năng tiết kiệm điện, quyết định đến ngân sách đầu tư, tài chính kinh tế mỗi gia đình thì các chức năng, chế độ hiện đại trang bị trên máy lạnh Samsung có ảnh hưởng trực tiếp đến sự tiện nghi, thuận tiện trong sử dụng của người dùng.

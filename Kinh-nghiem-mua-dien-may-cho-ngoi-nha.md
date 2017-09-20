@@ -4,13 +4,14 @@ Dưới đây là những kinh nghiệm mua đồ điện máy cho ngôi nhà gi
 
 Máy giặt
 
-Trên thị trường có hai loại [https://nhanhavui.com.vn/may-giat/](https://nhanhavui.com.vn/may-giat/) để bạn lựa chọn: máy giặt cửa trên và máy giặt trước. Ưu điểm của máy giặt cửa trên là giá cả cạnh tranh nhưng loại máy giặt này lại gây ra tiếng ồn lớn. Ngược lại, máy giặt cửa trước có giá cả đắt hơn.
+Trên thị trường có hai loại [Máy giặt giá rẻ](https://nhanhavui.com.vn/may-giat/) để bạn lựa chọn: máy giặt cửa trên và máy giặt trước. Ưu điểm của máy giặt cửa trên là giá cả cạnh tranh nhưng loại máy giặt này lại gây ra tiếng ồn lớn. Ngược lại, máy giặt cửa trước có giá cả đắt hơn.
 
 Ưu điểm vượt trội của máy giặt cửa trước là không gây tiếng ồn, quần áo không bị cuộn tròn, vò nát. Một nhược điểm của máy giặt cửa trước là khó bảo trì, vì vậy nếu bạn đang định đầu tư căn hộ cho thuê không nên sử dụng loại máy giặt này mà nên thay bằng máy giặt cửa trên.
 
 Máy lạnh
 
 ![](https://i.imgur.com/jwdXaXA.jpg)
+
 Sản phẩm máy lạnh cho ngôi nhà
 
 Mọi người thường cho rằng sử dụng máy điều hòa công nghệ inverter sẽ tiết kiệm điện năng nhưng thực tế không hẳn vậy. Theo kinh nghiệm của tư vấn, máy điều hòa inverter thích hợp sử dụng cho những không gian có diện tích không quá rộng, thời gian sử dụng liên tục. Như vậy, phòng ngủ là không gian thích hợp vì căn phòng có diện tích vừa đủ cho máy chạy được đúng công suất và thời gian sử dụng điều hòa liên tục trong thời gian dài.

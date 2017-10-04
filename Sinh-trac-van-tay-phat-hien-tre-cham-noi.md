@@ -2,7 +2,7 @@ Ngày nay trẻ chậm nói hay rối loạn ngôn ngữ trước 3 tuổi là n
 
 Có những cha mẹ không cho rằng đó là bệnh lí mà cứ nghĩ lớn hơn nó sẽ biết nói hay có cha mẹ lại lo lắng quá mức, tạo áp lực cho trẻ.
 
-Trước tiên hãy cùng (**[Sinh trac hoc van tay](https://vi-vn.facebook.com/sinhtracvantayelitesymbol/)**) Elite Symbol tìm hiểu quy trình phát triển ngôn ngữ bình thường ở trẻ:
+Trước tiên hãy cùng **[Sinh trac hoc van tay](https://vi-vn.facebook.com/sinhtracvantayelitesymbol/)** Elite Symbol tìm hiểu quy trình phát triển ngôn ngữ bình thường ở trẻ:
 
 Trẻ từ 6 đến 12 tháng
 

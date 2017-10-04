@@ -2,7 +2,7 @@ Ngày nay trẻ chậm nói hay rối loạn ngôn ngữ trước 3 tuổi là n
 
 Có những cha mẹ không cho rằng đó là bệnh lí mà cứ nghĩ lớn hơn nó sẽ biết nói hay có cha mẹ lại lo lắng quá mức, tạo áp lực cho trẻ.
 
-Trước tiên hãy cùng [https://vi-vn.facebook.com/sinhtracvantayelitesymbol/](**Sinh trac hoc van tay**) Elite Symbol tìm hiểu quy trình phát triển ngôn ngữ bình thường ở trẻ:
+Trước tiên hãy cùng (**[Sinh trac hoc van tay](https://vi-vn.facebook.com/sinhtracvantayelitesymbol/)**) Elite Symbol tìm hiểu quy trình phát triển ngôn ngữ bình thường ở trẻ:
 
 Trẻ từ 6 đến 12 tháng
 
@@ -13,6 +13,7 @@ Trẻ từ 6 đến 12 tháng
 -  Kỹ năng bắt chước của bé phát triển, trẻ có thể bắt chước hành động như vỗ tay. Bé cũng có thể bắt chước âm thanh khi có ai ê a với bé. 
 
 ![](https://i.imgur.com/Jo9xt9Q.jpg)
+
 Mỗi giai đoạn bé lại có một sự phát triển về ngôn ngữ
 
 Trẻ từ 12 đến 15 tháng
@@ -46,6 +47,7 @@ Trẻ từ 2 đến 3 tuổi
 -  Trẻ tự nói chuyện với mình khi chơi và câu chuyện của trẻ khá dễ hiểu.
 
 ![](https://i.imgur.com/yaSOiv1.jpg) 
+
 Khoảng 3 tuổi bé đã có thể biết hát theo nhịp điệu
 
 Những nguyên nhân chính khiến trẻ chậm nói:

@@ -7,6 +7,7 @@ Việc khám phá ra sở trường là điều rất quan trọng. Bởi một 
 Chính vì tầm quan trọng của vấn đề này mà đã có rất nhiều các chương trình hướng nghiệp, các dịch vụ hướng nghiệp, các buổi hội thảo chuyên đề, trắc nghiệm về hướng nghiệp xuất hiện rất nhiều trên thị trường. Tuy nhiên, đó chỉ là những công cụ hỗ trợ các bạn trên hành trình tìm hiểu về tính cách, thiên hướng,… của bản thân. Nhưng quan trọng nhất bạn phải là người tự khám phá và phát hiện ra những sở trường của riêng mình.
 
 ![](https://i.imgur.com/qrUNiYN.jpg)
+
 Sở trường có vai trò quan trọng trong phát triển bản thân
 
 Song, việc khám phá ra sở trường là một quá trình khó khăn và cần sự kiên trì, đôi khi nó cũng cần có cơ hội mới có thể bộc lộ ra. Chính vì vậy, mỗi người chúng ta phải liên tục thử sức mình trong nhiều lĩnh vực và môi trường khác nhau để có dịp quan sát và nhận định rõ hơn về mình.
@@ -18,6 +19,7 @@ Xem thêm: [http://elite-symbol.com/sinh-trac-hoc-dau-van-tay/](http://elite-sym
 Và một điều không thể bỏ qua đó là bạn nên thường xuyên lắng nghe những lời nhận xét của người khác về bản thân mình để phân tích, đánh giá, kết hợp cùng với những gì mình chiêm nghiệm được để rút ra được những ưu, nhược điểm, sở trường, sở đoản của mình một cách chính xác nhất có thể. Bởi chắc hẳn trong nhiều trường hợp thì những người ngoài cuộc sáng suốt hơn, tuy nhiên cốt lõi vấn đề vẫn là tự bản thân mỗi người phải tự thân vận động để tìm hiểu và khám phá về bản thân mình.
 
 ![](https://i.imgur.com/mzfcINh.jpg)
+
 Thẩu hiểu bản thân để thành công trong cuộc sống
 
 Để có thể sớm biết được những năng khiếu của mình, chúng ta phải có ý thức trách nhiệm trong việc khám phá bản thân, liên tục thử sức với những điều mới lạ, biết cách tiếp thu và lắng nghe những nhận định khách quan về bản thân mình. Đó cũng chính là một cách rất tốt để phát triển tối đa những sở trường của mình và tận hưởng một cuộc đời thật ý nghĩa bằng tất cả sự đam mê, nhiệt huyết và tình yêu cuộc sống của mình.

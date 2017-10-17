@@ -1,6 +1,6 @@
 Hành trình nuôi dạy con chưa bao giờ là điều dễ dàng với những bậc làm cha làm mẹ. Phụ huynh nào cũng luôn mong muốn con sẽ lớn lên khoẻ mạnh và thành công trong tương lại. Ngày nay, xu hướng của bố mẹ Việt đó là thường xuyên cho con tham gia các khoá học, lớp học năng khiếu nhằm kích hoạt những khả năng của con toàn diện.
  
-Nhưng học một cách tràn làn không có định hướng cụ thể lại là một điều tai hại. Không chỉ tiêu tốn thời gian tiền bạc của phụ huynh mà còn khiến con luôn mệt mỏi. Vì thế, bài viết dưới đây, để giúp bố mẹ nuôi dạy con dễ dàng hơn, **[Sinh trắc học dấu vân tay ](https://www.youtube.com/watch?v=eC0hwRmx6E0)** Elite Symbol sẽ chia sẻ đến bạn một số kinh nghiệm nhé.
+Nhưng học một cách tràn làn không có định hướng cụ thể lại là một điều tai hại. Không chỉ tiêu tốn thời gian tiền bạc của phụ huynh mà còn khiến con luôn mệt mỏi. Vì thế, bài viết dưới đây, để giúp bố mẹ nuôi dạy con dễ dàng hơn, **[Sinh trắc học dấu vân tay](https://www.youtube.com/watch?v=eC0hwRmx6E0)** Elite Symbol sẽ chia sẻ đến bạn một số kinh nghiệm nhé.
  
 5 điều cần tránh muốn nuôi dạy con đúng cách
  

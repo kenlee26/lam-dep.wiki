@@ -5,6 +5,7 @@ Tại Việt Nam, sinh trắc vân tay đang nhận được sự quan tâm củ
 Với những quảng cáo tuyệt vời về ứng dụng của khoa học này nên sinh trắc vân tay ngày càng trở nên phổ biến và được áp dụng một cách hiệu quả trong các lĩnh vực của cuộc sống. Vân tay là thứ duy nhất không thay đổi theo thời gian. Dấu vân tay của mỗi người là duy nhất cho nên xác định tính cách hành vi qua vân tay là điều hoàn toàn có thể. Dấu vân tay của con người sẽ được hình thành song hành với não bộ của mỗi con người. Kể từ khi còn trong bào thai từ tuần thứ 13 đến tuần thứ 19 và nó sẽ theo bạn đến khi mất.
 
 ![](http://i.imgur.com/U847IIN.png) 
+
 Elite Symbol – khoa học khám phá và phát triển tài năng
 
 Phương pháp phân tích sinh trắc vân tay là phương pháp khoa học trên cơ sở phân tích một thuộc tính vật lý duy nhất của cơ thể. Khi thực hiện người ta sẽ dùng máy để scan dấu vân tay của bạn sao đó phân tích trên cơ sở khoa học. Từ đó có thể kết luận về đặc tính hay hành vi cá nhân. Do đó mà người xem sẽ hiểu được mình hơn, có cái nhìn toàn diện về bản thân.
@@ -26,6 +27,7 @@ Về mặt phát triển của cá nhân, sinh trắc vân tay giúp
 -Nâng cao ý thức về giá trị của cuộc sống và hạnh phúc
 
 ![](https://i.imgur.com/Zs5MjSU.jpg)
+
 Phát huy thế mạnh của bản thân nhờ phân tích vân tay
 
 Kết quả sẽ cho biết dung lượng tiếp nhận thông tin của não bộ, các chỉ số phát triển năng lực của con người như IQ, EQ, AQ…

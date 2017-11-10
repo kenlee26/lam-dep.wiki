@@ -6,6 +6,7 @@ Máy giặt này có thiết kế nhỏ gọn, hiện đại với thiết kế 
 
 
 ![](https://i.imgur.com/6y5owV3.jpg)
+
 Máy giặt giúp công việc giặt giũ nhẹ nhàng
 
 Bên cạnh đó, sản phẩm này được trang bị công nghệ tự động làm sạch lồng giặt kết hợp với 7 tính năng ưu việt giúp cho lồng giặt sạch sẽ, đảm bảo quần áo luôn được giặt sạch và giúp bạn giảm thiểu rủi ro chống cháy, chống sét, bo mạnh chống ẩm, chống nấm mốc, chống rỉ sét và chống kẹt mâm giặt.
@@ -22,6 +23,7 @@ Cuộc sống luôn bận rộn và lấy khá nhiều thời gian của bạn, 
 
 
 ![](https://i.imgur.com/Ud2lwZd.jpg)
+
 Lựa chọn máy giặt cho gia đình
 
 Máy Giặt LG Lồng Đứng WF-S8019DB

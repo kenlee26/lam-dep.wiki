@@ -92,3 +92,5 @@ Trên đây là danh sách các phần mềm giả lập android nhẹ nhất hi
 Bên cạnh những phần mềm được nhắc đến trong bài viết này thì vẫn còn nhiều các ứng dụng giả lập khác như: Nox App Player, MEmu App Player, Remix OS, AMIDuOS hay MirrorGo... Bạn hãy tìm hiểu và lựa chọn cho phù hợp.
 
 Chúc bạn thành công!
+
+Nguồn: [https://maytinhtram.vn/phan-mem-trinh-gia-lap-android-nhe-nhat-cho-may-cau-hinh-yeu.html](https://maytinhtram.vn/phan-mem-trinh-gia-lap-android-nhe-nhat-cho-may-cau-hinh-yeu.html)

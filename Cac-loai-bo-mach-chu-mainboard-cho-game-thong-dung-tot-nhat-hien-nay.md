@@ -1,4 +1,6 @@
 Nếu vai trò của CPU được ví là bộ não thì bạn sẽ coi mainboard là thứ chứa đựng đầu não. Mainboard là một “khung xương trụ” để các phần cứng trong máy có thể hoạt động và liên kết, gắn bó được với nhau.
+
+Nếu vai trò của CPU được ví là bộ não thì bạn sẽ coi mainboard là thứ chứa đựng đầu não. Mainboard là một “khung xương trụ” để các phần cứng trong máy có thể hoạt động và liên kết, gắn bó được với nhau.
 Việc chọn lựa một chiếc MainBoard cũng là việc quan trọng, rất cần được quan tâm chú ý nhất là đối với công việc chơi game, đồ họa tốc độ cao. Thị trường cũng phát triển nhiều loại mainboard. Vậy các loại mainboard thông dụng hiện nay phục vụ tốt cho công tác chơi game. Cùng Worklap tìm hiểu bài viết sau đây.
 
 Mainboard là gì

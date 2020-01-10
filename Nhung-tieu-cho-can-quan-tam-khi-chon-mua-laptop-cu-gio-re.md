@@ -53,6 +53,6 @@ Chế độ bảo hành laptop rõ ràng
 
 Máy Tính Trạm có chế độ bảo hành cụ thể, rõ ràng và tư vấn rất kỹ về chính sách bảo hành cho khách hàng trước khi mua sản phẩm. Khi mua laptop cũ core i5 tại Máy Tính Trạm, các bạn sẽ được đổi trả máy tính trong vòng 15 ngày sử dụng nếu bị lỗi phần cứng và được bảo hành hợp lý nhất.
 
-Bạn muốn tìm mua _**[https://www.facebook.com/maytinhtram/](laptop giá rẻ dành cho sinh viên)**_ core i5 giá rẻ những chưa biết lựa chọn ở đâu, hãy liên hệ ngay Máy Tính Trạm qua hotline 0921.80.81.82 - 0921.84.85.86 để được tư vấn kỹ hơn.
+Bạn muốn tìm mua [laptop giá rẻ dành cho sinh viên](https://www.facebook.com/maytinhtram/) core i5 giá rẻ những chưa biết lựa chọn ở đâu, hãy liên hệ ngay Máy Tính Trạm qua hotline 0921.80.81.82 - 0921.84.85.86 để được tư vấn kỹ hơn.
 
 Tại đây, Cửa hàng Máy Tính Trạm 373/171 Lý Thường Kiệt, P9, Q. Tân Bình, TP. Hồ Chí Minh luôn có đa dạng các laptop giá rẻ cấu hình cao chơi game tốt nhất tại HCM cho bạn lựa chọn.

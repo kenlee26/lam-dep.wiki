@@ -6,7 +6,7 @@ Dưới đây là Những tiêu chí cần quan tâm khi chọn mua laptop cũ g
 
 Những tiêu chí cần quan tâm khi chọn mua laptop cũ giá rẻ
 
-Người dùng nào cũng mong muốn lựa chọn cho mình những chiếc laptop giá rẻ, thiết kế đẹp, cấu hình máy ổn định. Tuy nhiên không phải người dùng nào cũng có kinh nghiệm trong việc lựa chọn sản phẩm _**[laptop cu gia re](https://maytinhtram.vn/laptop/)**_ phù hợp cho mình. Do vậy, tìm mua cho mình một laptop giá rẻ cho dân văn phòng các bạn cần lưu ý những điều sau:
+Người dùng nào cũng mong muốn lựa chọn cho mình những chiếc laptop giá rẻ, thiết kế đẹp, cấu hình máy ổn định. Tuy nhiên không phải người dùng nào cũng có kinh nghiệm trong việc lựa chọn sản phẩm [laptop cu gia re](https://maytinhtram.vn/laptop/) phù hợp cho mình. Do vậy, tìm mua cho mình một laptop giá rẻ cho dân văn phòng các bạn cần lưu ý những điều sau:
 
 - Màn hình
 

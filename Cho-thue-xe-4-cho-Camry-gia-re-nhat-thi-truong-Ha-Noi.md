@@ -46,7 +46,7 @@ Chi phí tiết kiệm nhưng vẫn đảm bảo khách hàng được sử dụ
 
 Giá thuê xe tiết kiệm nhất
 
-Khi sử dụng dịch vụ **[https://trello.com/chothuexe4cho](Cho thuê xe 4 chỗ đi các tỉnh phía Bắc giá rẻ nhất tại Hà Nội)**, quý khách luôn quan tâm tới giá vì vậy chúng tôi luôn có nhân viên hỗ trợ trực tiếp để báo giá. Mời các bạn tham khảo qua để lên kế hoạch cho hành trình của mình nhé
+Khi sử dụng dịch vụ **[Cho thuê xe 4 chỗ đi các tỉnh phía Bắc giá rẻ nhất tại Hà Nội](https://trello.com/chothuexe4cho)**, quý khách luôn quan tâm tới giá vì vậy chúng tôi luôn có nhân viên hỗ trợ trực tiếp để báo giá. Mời các bạn tham khảo qua để lên kế hoạch cho hành trình của mình nhé
 
 
 ![](https://i.imgur.com/SIkDXkl.jpg)

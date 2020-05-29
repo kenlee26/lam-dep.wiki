@@ -13,7 +13,8 @@ Laptop cũ là sản phẩm đã được sử dụng qua, tuy nhiên tuỳ theo
 Nhiều đối tượng có thể sử dụng laptop cũ giá rẻ
 
 Máy Tính Việt– Địa chỉ máy tính laptop cũ tại TPHCM tốt nhất hiện nay
-Shop bán laptop cũ uy tín Máy Tính Việt là cửa hàng chuyên cung cấp các sản phẩm laptop cũ có chất lượng tại Quận 3, TPHCM. Tại cửa hàng Máy Tính Việt có đầy đủ các thương hiệu laptop cũ được người dùng Việt ưa chuộng, được nhập khẩu trực tiếp từ nước ngoài. Các sản phẩm laptop cũ tại đây đáp ứng cho nhiều phân khúc khách hàng khác nhau, từ học sinh, sinh viên, người mới đi làm, dân văn phòng, dân kỹ thuật hay các game thủ…
+
+**[Shop bán laptop cũ uy tín](https://player.me/maytinhviet/about)** Máy Tính Việt là cửa hàng chuyên cung cấp các sản phẩm laptop cũ có chất lượng tại Quận 3, TPHCM. Tại cửa hàng Máy Tính Việt có đầy đủ các thương hiệu laptop cũ được người dùng Việt ưa chuộng, được nhập khẩu trực tiếp từ nước ngoài. Các sản phẩm laptop cũ tại đây đáp ứng cho nhiều phân khúc khách hàng khác nhau, từ học sinh, sinh viên, người mới đi làm, dân văn phòng, dân kỹ thuật hay các game thủ…
 
 Mọi khách hàng khi đến mua laptop cũ tại cửa hàng Máy Tính Việt đều được cung cấp giấy tờ mua bán rõ ràng và minh bạch. Đây chính là cơ sở pháp lý để người mua có thể thực hiện yêu cầu bảo hành khi thiết bị có sự cố, trục trặc xảy ra; giúp người mua yên tâm hơn khi quyết định chọn mua laptop cũ tại Máy Tính Việt dù đang ở rất xa TPHCM.
 

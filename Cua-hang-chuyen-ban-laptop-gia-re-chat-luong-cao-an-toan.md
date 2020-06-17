@@ -1,4 +1,4 @@
-# **Những lưu ý khi mua laptop tại cửa hàng máy tính laptop cũ giá rẻ**
+## **Những lưu ý khi mua laptop tại cửa hàng máy tính laptop cũ giá rẻ**
 
 Thị trường laptop hiện nay đang có nhiều cửa hàng máy tính, laptop đa dạng bạn có thể tìm kiếm dược dễ dàng qua mạng xã hội hay trang web. Nhưng chọn được cửa hàng nào an toàn uy tín thì cần bạn phải quan tâm để có những laptop tốt, giá hợp lý và an toàn. Cửa hàng **[Máy Tính Trạm chuyên laptop PC đồ hoạ cấu hình cao giá rẻ HCM](https://maytinhtram.vn/)** chuyên các laptop cũ giá tốt, chất lượng cao, an toàn sẽ đem lại cho bạn những trải nghiệm thú vị.
 

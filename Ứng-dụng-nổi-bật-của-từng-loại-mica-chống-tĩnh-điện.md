@@ -1,0 +1,1 @@
+Nhắc đến những sản phẩm từ mica, người dùng chắc hẳn đều nghe đến mặt hàng mica ngăn tĩnh điện. Đây là dòng nhựa mica được đánh giá cao bởi độ an toàn, sự bền bỉ cùng nhiều đặc tính tốt mà dòng vật tư này đem đến cho người dùng. Vì thế hiện nay sử dụng mica Hàn Quốc chống tĩnh trong gia công sản phẩm ngày càng phổ biến.
